@@ -1,6 +1,6 @@
 export function TermsPage() {
   return (
-    <div className="mx-auto max-w-5xl px-5 py-16 sm:px-8 sm:py-20">
+    <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
       <h1 className="font-display text-4xl font-extrabold tracking-tight text-ink sm:text-5xl">
         Terms of Service
       </h1>

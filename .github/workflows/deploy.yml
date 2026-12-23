@@ -41,10 +41,6 @@ jobs:
       - name: Build
         run: pnpm build
 
-      # GitHub Pages serves 404.html for unknown paths; copy index so SPA routes work.
-      - name: Add SPA fallback
-        run: cp dist/index.html dist/404.html
-
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

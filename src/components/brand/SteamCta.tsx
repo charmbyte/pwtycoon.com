@@ -12,7 +12,7 @@ type SteamCtaProps = {
 export function SteamCta({
   className,
   size = 'lg',
-  label = 'Wishlist on Steam',
+  label = 'Buy on Steam',
 }: SteamCtaProps) {
   return (
     <Button asChild variant="steam" size={size} className={cn(className)}>

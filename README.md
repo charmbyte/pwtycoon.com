@@ -13,14 +13,26 @@ pnpm dev
 
 - `pnpm dev` — start local dev server
 - `pnpm lint` — run oxlint
-- `pnpm build` — typecheck and production build
+- `pnpm build` — typecheck, production build, and prerender
 - `pnpm preview` — preview production build
 
-## Replacing placeholders
+## Updating content
 
-- **Logo:** update `src/components/brand/Logo.tsx` or add art under `public/brand/`
-- **Intro video:** replace the video placeholder block in `src/pages/HomePage.tsx`
-- **Screenshots:** drop images into `public/screenshots/` as `shot-01.jpg` through `shot-06.jpg`
+Copy lives in `src/data/site.ts`. It follows the [Steam store page](https://store.steampowered.com/app/5039120/) and the game repo (`../pwtycoon`).
+
+- **Price, release, languages, requirements:** `PRICE`, `GAME_DETAILS`, and `SYSTEM_REQUIREMENTS`
+- **Features:** `FEATURE_SECTIONS` and `WORLDS`, adapted from `docs/steam-store-description.txt` in the game repo
+- **Updates:** `UPDATES`, from the released `[Client]` notes in the game's `CHANGELOG.md`
+- **Screenshots:** export each image from the game repo's `media/screenshots/` as WebP to `public/screenshots/<id>.webp` (1920×1080) and `public/screenshots/thumbs/<id>.webp` (800×450), then list it in `SCREENSHOTS`
+- **Feature crops:** `public/features/`, cut from the same screenshots
+- **Logo and art:** `public/brand/` and `public/art/` (`og.jpg` is the social share image)
+
+## Search engines
+
+`pnpm build` prerenders each page to plain HTML (`scripts/prerender.mjs`), so crawlers don't need JavaScript. It also writes `sitemap.xml` and `404.html`.
+
+- **Titles, descriptions, and structured data:** `src/data/seo.ts`. Price, languages, and release date also appear in the structured data there, so keep them in step with Steam.
+- **New pages:** add the route in `src/App.tsx` and an entry to `PAGES` in `src/data/seo.ts`.
 
 ## Deployment
 

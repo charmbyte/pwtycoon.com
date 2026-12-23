@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { Menu } from 'lucide-react'
 import { Logo } from '@/components/brand/Logo'
 import { SteamCta } from '@/components/brand/SteamCta'
@@ -15,9 +16,11 @@ import { COMMUNITY_LINKS } from '@/data/site'
 import { cn } from '@/lib/utils'
 
 const navItems = [
-  { href: '#features', label: 'Features' },
-  { href: '#screenshots', label: 'Screenshots' },
-  { href: '#community', label: 'Community' },
+  { href: '/#features', label: 'Features' },
+  { href: '/#worlds', label: 'Worlds & mods' },
+  { href: '/#screenshots', label: 'Screenshots' },
+  { href: '/#updates', label: 'Updates' },
+  { href: '/#community', label: 'Community' },
 ] as const
 
 function NavAnchor({
@@ -32,8 +35,8 @@ function NavAnchor({
   className?: string
 }) {
   return (
-    <a
-      href={href}
+    <Link
+      to={href}
       onClick={onNavigate}
       className={cn(
         'relative py-1 text-sm font-semibold text-muted transition-colors hover:text-ink',
@@ -42,7 +45,7 @@ function NavAnchor({
       )}
     >
       {label}
-    </a>
+    </Link>
   )
 }
 
@@ -51,16 +54,16 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-line/80 bg-paper/90 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-5xl items-center justify-between gap-4 px-5 sm:h-20 sm:px-8">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:h-20 sm:px-8">
         <Logo size="sm" />
 
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
           {navItems.map((item) => (
             <NavAnchor key={item.href} {...item} />
           ))}
         </nav>
 
-        <div className="hidden md:block">
+        <div className="hidden lg:block">
           <SteamCta size="default" />
         </div>
 
@@ -69,7 +72,7 @@ export function SiteHeader() {
             <Button
               variant="ghost"
               size="icon"
-              className="md:hidden"
+              className="lg:hidden"
               aria-label="Open menu"
             >
               <Menu className="size-5" />

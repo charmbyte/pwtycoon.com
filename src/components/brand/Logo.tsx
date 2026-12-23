@@ -35,11 +35,11 @@ export function Logo({ className, size = 'md', asLink = true }: LogoProps) {
       )}
     >
       <img
-        src="/brand/logo.png"
+        src="/brand/logo-small.webp"
         alt=""
         className={cn('shrink-0 object-contain', iconSizeClasses[size])}
-        width={512}
-        height={512}
+        width={108}
+        height={90}
         decoding="async"
       />
       <span

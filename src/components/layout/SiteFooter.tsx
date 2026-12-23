@@ -6,7 +6,7 @@ export function SiteFooter() {
   return (
     <footer className="mt-auto">
       <Separator />
-      <div className="mx-auto max-w-5xl px-5 py-10 sm:px-8">
+      <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8">
         <div className="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
           <div className="space-y-2">
             <p className="font-display text-sm font-semibold tracking-wide text-ink uppercase">
@@ -14,6 +14,9 @@ export function SiteFooter() {
             </p>
             <p className="text-sm text-muted">
               © 2026 CharmByte, LLC. All rights reserved.
+              <br />
+              Pro Wrestling Tycoon and related marks are trademarks of
+              CharmByte, LLC.
             </p>
           </div>
 

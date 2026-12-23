@@ -1,8 +1,10 @@
 @import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/oxanium";
 
 @theme {
-  --font-display: "Oswald", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oxanium Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
 
   --color-paper: #000000;
   --color-ink: #ffffff;
@@ -31,7 +33,7 @@
 
   html {
     color-scheme: dark;
-    @apply scroll-smooth;
+    @apply motion-safe:scroll-smooth;
   }
 
   body {
