@@ -313,6 +313,18 @@ export const WORLDS = [
 
 export const UPDATES = [
   {
+    version: '1.15',
+    date: 'December 2026',
+    title: 'Feud heat and brand booking',
+    items: [
+      'Feuds run from Ice Cold to Scorching, and cool down when your shows leave them out',
+      'Auto-booking respects brands, and every default brand name has its own logo',
+      'A Company Dojos page tracks trainees, graduation dates, and head trainers',
+      'More than 150 new portrait looks and 80 new title belt parts',
+      'Display cases for the Hall of Fame and yearly awards',
+    ],
+  },
+  {
     version: '1.14',
     date: 'December 2026',
     title: 'Clique rivalries and discovery',
@@ -332,16 +344,6 @@ export const UPDATES = [
       'Paid marketing campaigns for your wrestlers',
       'Mentors give their protégés lessons',
       'Prices follow historical inflation, and production upgrades unlock by year',
-    ],
-  },
-  {
-    version: '1.12',
-    date: 'December 2026',
-    title: 'Historical start dates',
-    items: [
-      'Start a random universe on any date from January 1, 1970',
-      'Promotions, cash, and star power that fit the era',
-      'Confetti when a title changes hands',
     ],
   },
 ] as const
