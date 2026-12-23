@@ -25,6 +25,7 @@ Copy lives in `src/data/site.ts`. It follows the [Steam store page](https://stor
 - **Updates:** `UPDATES`, from the released `[Client]` notes in the game's `CHANGELOG.md`
 - **Screenshots:** export each image from the game repo's `media/screenshots/` as WebP to `public/screenshots/<id>.webp` (1920×1080) and `public/screenshots/thumbs/<id>.webp` (800×450), then list it in `SCREENSHOTS`
 - **Feature crops:** `public/features/`, cut from the same screenshots
+- **Trailer:** `public/trailer/` holds a 1080p60 file, a 720p30 file for phones, and the poster. Both are compressed from the master, which is over GitHub's 100 MB file limit. Details are in `TRAILER`
 - **Logo and art:** `public/brand/` and `public/art/` (`og.jpg` is the social share image)
 
 ## Search engines

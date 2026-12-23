@@ -8,6 +8,18 @@ export const STEAM_NEWS_URL = 'https://store.steampowered.com/news/app/5039120'
 
 export const PRICE = '$14.99'
 
+export const TRAILER = {
+  name: 'Pro Wrestling Tycoon trailer',
+  description:
+    'A one-minute look at Pro Wrestling Tycoon: book the card, crown champions, fend off rival promotions, make payroll, and start a new universe in any year since 1970.',
+  src: '/trailer/trailer-1080p.mp4',
+  mobileSrc: '/trailer/trailer-720p.mp4',
+  poster: '/trailer/poster.webp',
+  /** ISO 8601 */
+  duration: 'PT1M',
+  uploadDate: '2026-12-22',
+} as const
+
 export const COMMUNITY_LINKS = [
   {
     label: 'Discord',

@@ -44,7 +44,7 @@ export function Logo({ className, size = 'md', asLink = true }: LogoProps) {
       />
       <span
         className={cn(
-          'font-display font-bold tracking-tight uppercase',
+          'font-display font-bold tracking-tight whitespace-nowrap uppercase',
           textSizeClasses[size],
         )}
       >

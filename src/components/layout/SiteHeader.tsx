@@ -16,6 +16,7 @@ import { COMMUNITY_LINKS } from '@/data/site'
 import { cn } from '@/lib/utils'
 
 const navItems = [
+  { href: '/#trailer', label: 'Trailer' },
   { href: '/#features', label: 'Features' },
   { href: '/#worlds', label: 'Worlds & mods' },
   { href: '/#screenshots', label: 'Screenshots' },
@@ -39,7 +40,7 @@ function NavAnchor({
       to={href}
       onClick={onNavigate}
       className={cn(
-        'relative py-1 text-sm font-semibold text-muted transition-colors hover:text-ink',
+        'relative py-1 text-sm whitespace-nowrap font-semibold text-muted transition-colors hover:text-ink',
         'after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:origin-left after:scale-x-0 after:bg-cyan-500 after:transition-transform after:duration-300 hover:after:scale-x-100',
         className,
       )}
@@ -57,13 +58,13 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:h-20 sm:px-8">
         <Logo size="sm" />
 
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-5 min-[1100px]:flex xl:gap-7" aria-label="Primary">
           {navItems.map((item) => (
             <NavAnchor key={item.href} {...item} />
           ))}
         </nav>
 
-        <div className="hidden lg:block">
+        <div className="hidden min-[1100px]:block">
           <SteamCta size="default" />
         </div>
 
@@ -72,7 +73,7 @@ export function SiteHeader() {
             <Button
               variant="ghost"
               size="icon"
-              className="lg:hidden"
+              className="min-[1100px]:hidden"
               aria-label="Open menu"
             >
               <Menu className="size-5" />

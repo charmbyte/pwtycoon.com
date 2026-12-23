@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { ExternalLink } from 'lucide-react'
 import { SteamCta } from '@/components/brand/SteamCta'
 import { ScreenshotGallery } from '@/components/home/ScreenshotGallery'
+import { TrailerPlayer } from '@/components/home/TrailerPlayer'
 import { Button } from '@/components/ui/button'
 import { Lightbox } from '@/components/ui/lightbox'
 import {
@@ -182,7 +183,7 @@ export function HomePage() {
           <div className="animate-fade-up-delay-2 mt-8 flex flex-wrap items-center justify-center gap-4">
             <SteamCta size="xl" label={`Buy on Steam for ${PRICE}`} />
             <Button asChild variant="outline" size="xl">
-              <a href="#features">See what you can do</a>
+              <a href="#trailer">Watch the trailer</a>
             </Button>
           </div>
           <ul className="animate-fade-up-delay-2 mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-neutral-300">
@@ -194,26 +195,17 @@ export function HomePage() {
         </div>
       </section>
 
+      {/* Trailer */}
+      <section id="trailer" className="scroll-mt-24" aria-label="Trailer">
+        <div className={container}>
+          <TrailerPlayer />
+        </div>
+      </section>
+
       {/* Intro */}
       <section id="features" className="scroll-mt-20">
-        <div className={cn(container, 'pb-16 sm:pb-24')}>
-          <button
-            type="button"
-            onClick={() => setOpenShot('dashboard')}
-            className="block w-full overflow-hidden rounded-lg border border-line transition-colors hover:border-cyan-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-          >
-            <img
-              src="/screenshots/dashboard.webp"
-              srcSet="/screenshots/thumbs/dashboard.webp 800w, /screenshots/dashboard.webp 1920w"
-              sizes="(min-width: 1152px) 1088px, 100vw"
-              loading="lazy"
-              alt="The dashboard, with a discipline decision waiting, today’s shows, upcoming shows, messages, and top news. Open full screenshot."
-              width={1920}
-              height={1080}
-              className="h-auto w-full"
-            />
-          </button>
-          <div className="mt-12 grid gap-8 lg:grid-cols-2 lg:gap-14">
+        <div className={cn(container, 'py-16 sm:py-24')}>
+          <div className="grid gap-8 lg:grid-cols-2 lg:gap-14">
             <h2 className="font-display text-3xl font-bold text-balance text-ink sm:text-4xl">
               If you’ve ever thought “I would have booked that differently,”
               prove it

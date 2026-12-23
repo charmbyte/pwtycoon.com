@@ -4,6 +4,7 @@ import {
   SCREENSHOTS,
   STEAM_URL,
   SYSTEM_REQUIREMENTS,
+  TRAILER,
 } from '@/data/site'
 
 /** Must match public/CNAME. The apex domain redirects here. */
@@ -85,6 +86,7 @@ export function getStructuredData() {
         screenshot: SCREENSHOTS.slice(0, 9).map(
           (shot) => `${SITE_ORIGIN}/screenshots/${shot.id}.webp`,
         ),
+        trailer: { '@id': `${SITE_ORIGIN}/#trailer` },
         genre: ['Simulation', 'Sports', 'Strategy'],
         applicationCategory: 'GameApplication',
         gamePlatform: 'PC',
@@ -108,6 +110,17 @@ export function getStructuredData() {
           availability: 'https://schema.org/InStock',
           url: STEAM_URL,
         },
+      },
+      {
+        '@type': 'VideoObject',
+        '@id': `${SITE_ORIGIN}/#trailer`,
+        name: TRAILER.name,
+        description: TRAILER.description,
+        thumbnailUrl: SITE_ORIGIN + TRAILER.poster,
+        contentUrl: SITE_ORIGIN + TRAILER.src,
+        uploadDate: TRAILER.uploadDate,
+        duration: TRAILER.duration,
+        publisher: { '@id': organizationId },
       },
     ],
   }
