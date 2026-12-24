@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { ExternalLink } from 'lucide-react'
 import { SteamCta } from '@/components/brand/SteamCta'
+import { Platforms } from '@/components/home/Platforms'
 import { ScreenshotGallery } from '@/components/home/ScreenshotGallery'
 import { TrailerPlayer } from '@/components/home/TrailerPlayer'
 import { Button } from '@/components/ui/button'
@@ -186,8 +187,8 @@ export function HomePage() {
               <a href="#trailer">Watch the trailer</a>
             </Button>
           </div>
-          <ul className="animate-fade-up-delay-2 mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-neutral-300">
-            <li>Windows</li>
+          <Platforms className="animate-fade-up-delay-2 mt-10" />
+          <ul className="animate-fade-up-delay-2 mt-10 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-neutral-300">
             {HIGHLIGHTS.map((item) => (
               <li key={item}>{item}</li>
             ))}
@@ -427,7 +428,7 @@ export function HomePage() {
             </h2>
             <DetailList items={SYSTEM_REQUIREMENTS} />
             <p className="mt-4 text-sm text-muted">
-              A macOS version is coming soon.
+              Mac and Linux versions are coming soon.
             </p>
           </div>
           <p className="max-w-3xl text-sm leading-relaxed text-muted lg:col-span-2">
