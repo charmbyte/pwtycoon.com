@@ -381,10 +381,12 @@ export function HomePage() {
             {UPDATES.map((update) => (
               <article key={update.version}>
                 <p className="text-sm text-muted">
-                  Version {update.version}, {update.date}
+                  {update.title
+                    ? `Version ${update.version}, ${update.date}`
+                    : update.date}
                 </p>
                 <h3 className="mt-1 font-display text-xl font-semibold text-ink">
-                  {update.title}
+                  {update.title ?? `Version ${update.version}`}
                 </h3>
                 <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted marker:text-cyan-500">
                   {update.items.map((item) => (

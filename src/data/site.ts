@@ -1,3 +1,5 @@
+import updates from './updates.json'
+
 export const STEAM_URL =
   'https://store.steampowered.com/app/5039120/Pro_Wrestling_Tycoon/'
 
@@ -308,45 +310,18 @@ export const WORLDS = [
 ] as const
 
 /* -------------------------------------------------------------------------- */
-/* Updates (from the released [Client] notes in the game's CHANGELOG.md)      */
+/* Updates (from Steam's update notes, synced by `pnpm sync:updates`)         */
 /* -------------------------------------------------------------------------- */
 
-export const UPDATES = [
-  {
-    version: '1.15',
-    date: 'December 2026',
-    title: 'Feud heat and brand booking',
-    items: [
-      'Feuds run from Ice Cold to Scorching, and cool down when your shows leave them out',
-      'Auto-booking respects brands, and every default brand name has its own logo',
-      'A Company Dojos page tracks trainees, graduation dates, and head trainers',
-      'More than 150 new portrait looks and 80 new title belt parts',
-      'Display cases for the Hall of Fame and yearly awards',
-    ],
-  },
-  {
-    version: '1.14',
-    date: 'December 2026',
-    title: 'Clique rivalries and discovery',
-    items: [
-      'Backstage cliques can split, merge, change leaders, and feud with each other',
-      'Learn a worker’s skills and chemistry by watching them perform',
-      'Zoom in on World map territories to see the regions inside them',
-      'A crowd meter after every segment',
-    ],
-  },
-  {
-    version: '1.13',
-    date: 'December 2026',
-    title: 'Difficulty and talent marketing',
-    items: [
-      'Difficulty settings for each save',
-      'Paid marketing campaigns for your wrestlers',
-      'Mentors give their protégés lessons',
-      'Prices follow historical inflation, and production upgrades unlock by year',
-    ],
-  },
-] as const
+export type Update = {
+  version: string
+  date: string
+  /** Written by hand. Steam's notes don't have one. */
+  title?: string
+  items: string[]
+}
+
+export const UPDATES: Update[] = updates
 
 /* -------------------------------------------------------------------------- */
 /* Details (from the Steam store page)                                        */

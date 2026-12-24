@@ -1,0 +1,36 @@
+[
+  {
+    "version": "1.16",
+    "date": "December 2026",
+    "items": [
+      "The Default universe is here",
+      "A new gimmick now gets a crowd reaction when it debuts, from Very Unsuccessful to Very Successful, which moves the worker’s momentum, morale and popularity",
+      "You can now change a wrestler’s push, manager, gimmick and turn plan by right-clicking their name anywhere in the game, as long as they are on your roster",
+      "New promotions now open when others close",
+      "New Goals page, under Business in the sidebar"
+    ]
+  },
+  {
+    "version": "1.15",
+    "date": "December 2026",
+    "title": "Feud heat and brand booking",
+    "items": [
+      "Feuds run from Ice Cold to Scorching, and cool down when your shows leave them out",
+      "Auto-booking respects brands, and every default brand name has its own logo",
+      "A Company Dojos page tracks trainees, graduation dates, and head trainers",
+      "More than 150 new portrait looks and 80 new title belt parts",
+      "Display cases for the Hall of Fame and yearly awards"
+    ]
+  },
+  {
+    "version": "1.14",
+    "date": "December 2026",
+    "title": "Clique rivalries and discovery",
+    "items": [
+      "Backstage cliques can split, merge, change leaders, and feud with each other",
+      "Learn a worker’s skills and chemistry by watching them perform",
+      "Zoom in on World map territories to see the regions inside them",
+      "A crowd meter after every segment"
+    ]
+  }
+]
