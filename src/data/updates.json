@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.17",
+    "date": "December 2026",
+    "items": [
+      "Live calls. While you run a televised show, it can now stop and ask you to make a call",
+      "Every live call has a cautious, a balanced and a bold choice, and any of them can help the segment or backfire",
+      "When a segment runs long, you can take the minutes from the next segment or the main event, or run over and upset the network",
+      "When the crowd is behind the booked loser, you can stick with the finish, end the match without a winner, or change the winner, even in a title match",
+      "When a wrestler shows up unfit to perform, you can keep the match short, send them out anyway, or send in a replacement who isn’t booked tonight"
+    ]
+  },
+  {
     "version": "1.16",
     "date": "December 2026",
     "items": [
@@ -20,17 +31,6 @@
       "A Company Dojos page tracks trainees, graduation dates, and head trainers",
       "More than 150 new portrait looks and 80 new title belt parts",
       "Display cases for the Hall of Fame and yearly awards"
-    ]
-  },
-  {
-    "version": "1.14",
-    "date": "December 2026",
-    "title": "Clique rivalries and discovery",
-    "items": [
-      "Backstage cliques can split, merge, change leaders, and feud with each other",
-      "Learn a worker’s skills and chemistry by watching them perform",
-      "Zoom in on World map territories to see the regions inside them",
-      "A crowd meter after every segment"
     ]
   }
 ]
