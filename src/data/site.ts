@@ -262,7 +262,7 @@ export const FEATURE_SECTIONS: FeatureSection[] = [
     title: 'The business doesn’t wait for you',
     body: [
       'Rival promotions hire, fire, book, protect their own stars, and try to poach yours. Ally with them, trade talent, go to war, or play dirty and hope it doesn’t end up in tomorrow’s paper.',
-      'Every region has its own economy and its own idea of what good wrestling looks like. The US, Japan, Mexico, and the British Isles each move through their own eras, and what drew money in the territory days won’t necessarily draw in the TV era.',
+      'Every region has its own economy and its own idea of what good wrestling looks like. Every part of the world moves through its own eras, and what drew money in the territory days won’t necessarily draw in the TV era.',
       'Every New Year’s Day there’s a full awards ballot for the year you just ran, and a Hall of Fame that remembers careers long after they’re over.',
     ],
     image: {

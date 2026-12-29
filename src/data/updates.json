@@ -1,5 +1,17 @@
 [
   {
+    "version": "1.18",
+    "date": "December 2026",
+    "title": "New eras, promised matches, and buyouts",
+    "items": [
+      "Eras now change the business too, from ticket and TV income to how many premium shows fans will support",
+      "19 new eras across the world, with show openings and match graphics that change to suit the times",
+      "Advertise a match at least a week ahead, and the build-up decides how much it helps or hurts your crowd and TV audience",
+      "When you buy a promotion, keep it running, make it a brand, or absorb it, and some mergers open with an invasion",
+      "A new look in the style of a live wrestling broadcast, with match results that build up to the winner and the grade"
+    ]
+  },
+  {
     "version": "1.17",
     "date": "December 2026",
     "items": [
@@ -19,18 +31,6 @@
       "You can now change a wrestler’s push, manager, gimmick and turn plan by right-clicking their name anywhere in the game, as long as they are on your roster",
       "New promotions now open when others close",
       "New Goals page, under Business in the sidebar"
-    ]
-  },
-  {
-    "version": "1.15",
-    "date": "December 2026",
-    "title": "Feud heat and brand booking",
-    "items": [
-      "Feuds run from Ice Cold to Scorching, and cool down when your shows leave them out",
-      "Auto-booking respects brands, and every default brand name has its own logo",
-      "A Company Dojos page tracks trainees, graduation dates, and head trainers",
-      "More than 150 new portrait looks and 80 new title belt parts",
-      "Display cases for the Hall of Fame and yearly awards"
     ]
   }
 ]
